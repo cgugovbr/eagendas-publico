@@ -1115,7 +1115,7 @@
 							}
 						],
 						"url": {
-							"raw": "{{url}}/api/v2/objetivos-compromissos/1",
+							"raw": "{{url}}/api/v2/objetivos-compromissos/10",
 							"host": [
 								"{{url}}"
 							],
@@ -1123,7 +1123,7 @@
 								"api",
 								"v2",
 								"objetivos-compromissos",
-								"1"
+								"10"
 							]
 						}
 					},
