@@ -5,10 +5,10 @@ Este repositório tem a finalidade de apresentar questões técnicas referentes 
 ## Visão Geral
 
 O Sistema Eletrônico de Agendas do Poder Executivo Federal - e-Agendas - 
-é uma plataforma destinada à fornecer à sociedade informações sobre compromissos públicos, 
+é uma plataforma destinada a fornecer à sociedade informações sobre compromissos públicos, 
 presentes e hospitalidades recebidos em representação institucional, inclusive em viagens. 
-Foi desenvolvido pela Controladoria-Geral da União (CGU) atenpara atender à legislação, 
-maiores informações favor acessar [https://www.gov.br/cgu/pt-br/assuntos/prevencao-da-corrupcao/transparencia-de-agendas](https://www.gov.br/cgu/pt-br/assuntos/prevencao-da-corrupcao/transparencia-de-agendas).
+Foi desenvolvida pela Controladoria-Geral da União (CGU) para atender à legislação, 
+maiores informações favor acessar [https://www.gov.br/cgu/pt-br/assuntos/integridade-publica/prevencao-a-conflito-de-interesses/transparencia-de-agendas](https://www.gov.br/cgu/pt-br/assuntos/integridade-publica/prevencao-a-conflito-de-interesses/transparencia-de-agendas).
 
 ## e-Agendas Público
 
@@ -27,7 +27,7 @@ A documentação completa do sistema está disponível em [**`/docs`**](./docs)
 
 #### API
 
-O sistema disponibiliza API de consulta, disponível publicamente à toda a sociedade.
+O sistema disponibiliza API de consulta, disponível publicamente a toda a sociedade. Veja o [guia inicial](./api-consulta) e a [lista de consultas](./api-consulta/consultas.md).
 
 ## Contato
 
